@@ -74,11 +74,10 @@ col_done: # finished one row, start setting up the next one
     j row_loop #jump
 
 done:
-    or a0, s7 #a0 holds OW mark
+    or a0, s7, zero #a0 holds OW mark
 
     #load the previously stored registers
     lw ra, 44(sp)
-    lw 
 
     lw s0, 40(sp)
     lw s1, 36(sp)
@@ -86,10 +85,9 @@ done:
     lw s3, 28(sp)
 
     lw s4, 24(sp)
-    lw s5, 22(sp)
-    lw s6, 18(sp)
+    lw s5, 20(sp)
+    lw s6, 16(sp)
     lw s7, 12(sp)
 
     addi sp, sp, 48
     ret
-
